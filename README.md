@@ -131,7 +131,7 @@ This project switches mains voltage and controls a spinning drum. Use properly r
 
 ## License
 
-[MIT](LICENSE) © Hassaan Hamd
+[MIT](LICENSE) © Hassaan Ahmad
 
 ## Author
 
